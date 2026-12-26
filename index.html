@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vellutine Gelato Artesanal · Marília</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Karla:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ameixa:#1f1030;--ameixa2:#2d1745;--roxo:#6b3fa0;--milho:#f1c84b;--inox:#cfd3d8;--creme:#f6efe2;--pad:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Karla,sans-serif;background:var(--creme);color:var(--ameixa);font-size:17px;line-height:1.5}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Bowlby One',serif;font-weight:400;line-height:1.02;letter-spacing:.005em}
+.w{padding:72px var(--pad);max-width:1180px;margin:0 auto}
+.btn{display:inline-block;background:var(--milho);color:var(--ameixa);font-weight:800;text-decoration:none;padding:15px 22px;border-radius:4px;border:2px solid var(--ameixa);box-shadow:4px 4px 0 var(--ameixa);font-size:16px}
+.btn.alt{background:transparent;color:var(--creme);border-color:var(--creme);box-shadow:4px 4px 0 var(--roxo)}
+.kick{font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--roxo);margin-bottom:12px}
+/* topo */
+.topo{background:var(--ameixa);color:var(--creme);display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden}
+.topo .foto{position:relative;aspect-ratio:4/3.4;background:var(--ameixa2)}
+.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.topo .tx{padding:34px var(--pad) 46px;max-width:620px}
+.topo h1{font-size:clamp(40px,11.5vw,84px);color:var(--milho);margin:10px 0 18px}
+.topo p{color:#e6dcf0;max-width:44ch;margin-bottom:24px}
+.topo .nome{font-weight:800;letter-spacing:.18em;font-size:13px;text-transform:uppercase;color:var(--inox)}
+.nota{display:inline-flex;gap:10px;align-items:center;margin-top:22px;font-size:14px;color:var(--inox)}
+.nota b{font-family:'Bowlby One';font-size:26px;color:var(--milho);font-weight:400}
+/* faixa inox */
+.inox{background:linear-gradient(180deg,#e6e8eb,#b9bec6 50%,#dfe2e6);border-block:3px solid var(--ameixa);overflow:hidden;white-space:nowrap}
+.inox div{display:inline-block;padding:15px 0;animation:r 38s linear infinite;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:14px}
+.inox span{margin:0 22px}.inox i{font-style:normal;color:var(--roxo)}
+@keyframes r{to{transform:translateX(-50%)}}
+/* vitrine */
+.vit{background:var(--creme)}
+.vit h2{font-size:clamp(34px,9vw,60px);margin-bottom:12px}
+.vit .intro{max-width:50ch;margin-bottom:36px}
+.cubas{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.cuba{background:var(--inox);border:3px solid var(--ameixa);border-radius:10px 10px 26px 26px;padding:12px;box-shadow:6px 6px 0 var(--ameixa);min-width:0}
+.cuba .pic{border-radius:4px;overflow:hidden;border:3px solid var(--ameixa);aspect-ratio:4/3.3;background:var(--ameixa2)}
+.cuba .pic img{width:100%;height:100%;object-fit:cover}
+.etq{background:var(--creme);border:2px solid var(--ameixa);margin:14px 6px 4px;padding:14px 16px 16px;border-radius:3px;position:relative}
+.etq:before{content:"";position:absolute;top:-8px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--inox);border:2px solid var(--ameixa)}
+.etq .n{font-weight:800;font-size:12px;letter-spacing:.14em;color:var(--roxo)}
+.etq h3{font-size:25px;margin:4px 0 8px}
+.etq p{font-size:15.5px;margin-bottom:14px}
+/* casa */
+.casa{background:var(--roxo);color:var(--creme)}
+.casa .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.casa h2{font-size:clamp(32px,8.6vw,54px);color:var(--milho);margin-bottom:16px}
+.casa .pic{border:3px solid var(--ameixa);box-shadow:8px 8px 0 var(--ameixa);border-radius:6px;overflow:hidden;aspect-ratio:16/10}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa blockquote{border-left:4px solid var(--milho);padding-left:16px;margin-top:24px;font-size:19px;font-style:italic}
+.casa cite{display:block;font-style:normal;font-size:14px;margin-top:8px;color:var(--inox)}
+/* galeria */
+.gal h2{font-size:clamp(32px,8.6vw,54px);margin-bottom:26px}
+.gal .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal .g div{border:3px solid var(--ameixa);border-radius:6px;overflow:hidden;aspect-ratio:1/1.1;background:var(--ameixa2)}
+.gal .g div.l{grid-column:1/-1;aspect-ratio:16/9}
+.gal img{width:100%;height:100%;object-fit:cover}
+/* depoimentos */
+.dep{background:var(--ameixa);color:var(--creme)}
+.dep h2{font-size:clamp(32px,8.6vw,54px);color:var(--milho);margin-bottom:8px}
+.dep .sub{color:var(--inox);margin-bottom:30px}
+.dep .cards{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.dep figure{background:var(--ameixa2);border:2px solid var(--roxo);border-radius:6px;padding:22px;min-width:0}
+.dep blockquote{font-size:17px}
+.dep .st{color:var(--milho);letter-spacing:.2em;margin-bottom:8px}
+.dep figcaption{margin-top:14px;font-weight:800;font-size:14px;color:var(--inox)}
+/* pedido */
+.ped{background:var(--milho)}
+.ped h2{font-size:clamp(32px,8.6vw,54px);margin-bottom:10px}
+.ped form{background:var(--creme);border:3px solid var(--ameixa);box-shadow:8px 8px 0 var(--ameixa);border-radius:8px;padding:24px;max-width:640px;margin-top:24px}
+.ped fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+.ped legend{font-weight:800;margin-bottom:10px}
+.ped fieldset label{display:block;border:2px solid var(--ameixa);border-radius:4px;padding:12px 14px;cursor:pointer;font-weight:600;background:#fff}
+.ped label:has(:checked){background:var(--roxo);color:#fff;border-color:var(--ameixa)}
+.ped label:has(:focus-visible){outline:3px solid var(--ameixa);outline-offset:2px}
+.ped input[type=checkbox]{margin-right:10px;accent-color:var(--milho)}
+.ped input[type=text]{width:100%;margin:6px 0 16px;padding:13px;border:2px solid var(--ameixa);border-radius:4px;font:inherit;background:#fff}
+.ped [data-msg]{background:var(--ameixa);color:var(--creme);padding:14px;border-radius:4px;font-size:15px;margin-bottom:18px}
+/* duvidas */
+.duv h2{font-size:clamp(32px,8.6vw,54px);margin-bottom:26px}
+.duv details{border-bottom:2px solid var(--ameixa);padding:18px 0}
+.duv summary{font-weight:800;font-size:18px;cursor:pointer;list-style:none}
+.duv summary::-webkit-details-marker{display:none}
+.duv summary:after{content:"+";float:right;font-family:'Bowlby One';color:var(--roxo)}
+.duv details[open] summary:after{content:"–"}
+.duv details p{margin-top:10px;max-width:60ch}
+/* horario */
+.hor{background:var(--ameixa);color:var(--creme)}
+.hor .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.hor h2{font-size:clamp(32px,8.6vw,54px);color:var(--milho);margin-bottom:20px}
+.hor table{width:100%;border-collapse:collapse}
+.hor td{padding:11px 0;border-bottom:1px solid #4a2d6a}
+.hor td:last-child{text-align:right;font-weight:800}
+.hor .fe td{color:#a99abb}
+.hor address{font-style:normal;font-size:19px;margin-bottom:22px}
+footer{background:#140a20;color:#a99abb;text-align:center;padding:26px var(--pad);font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s;text-align:center}
+.fixo.on{transform:none}
+.fixo .btn{display:block}
+@media(min-width:860px){
+ body{padding-bottom:0}.fixo{display:none}
+ .topo{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:640px;align-items:stretch}
+ .topo .foto{order:2;aspect-ratio:auto}.topo .tx{align-self:center;padding:60px 48px 60px max(var(--pad),calc((100vw - 1180px)/2))}
+ .cubas{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .casa .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+ .gal .g{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .g div.l{grid-column:span 2;aspect-ratio:auto}
+ .dep .cards,.hor .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){.inox div{animation:none}.fixo{transition:none}}
+@media(max-width:899px){footer{padding-bottom:110px}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+ <div class="foto" data-entra="foto"><div class="pic"><img src="img/hero.jpg" alt="Gelato de milho com canela e espiga de milho" width="1200" height="1000"></div></div>
+ <div class="tx">
+  <p class="nome" data-abre="0">Gelato artesanal · Marília</p>
+  <h1 data-abre="1">Vellutine</h1>
+  <p data-abre="2">Gelato de verdade, tirado de cubas de inox na hora: milho com canela, frutas na casquinha, morango, chocolate e mais.</p>
+  <div data-abre="3"><a class="btn" data-btn href="#pedido">Monte o seu pedido</a> <a class="btn alt" data-btn href="#vitrine">Ver os sabores</a></div>
+  <div class="nota" data-abre="4"><b>4,8</b><span>no Google, 136 avaliações</span></div>
+ </div>
+</header>
+
+<div class="inox" aria-hidden="true"><div><span>Milho com canela</span><i>●</i><span>Caramelo salgado</span><i>●</i><span>Ovomaltine</span><i>●</i><span>Morango</span><i>●</i><span>Chocolate</span><i>●</i><span>Frutas na casquinha</span><i>●</i><span>Bubble waffle</span><i>●</i><span>Milho com canela</span><i>●</i><span>Caramelo salgado</span><i>●</i><span>Ovomaltine</span><i>●</i><span>Morango</span><i>●</i><span>Chocolate</span><i>●</i><span>Frutas na casquinha</span><i>●</i><span>Bubble waffle</span><i>●</i></div></div>
+
+<section class="vit w" id="vitrine">
+ <p class="kick">A vitrine</p>
+ <h2>Cada cuba, uma etiqueta</h2>
+ <p class="intro">Escolha o que deu vontade e peça direto pelo WhatsApp. A mensagem já vai pronta.</p>
+ <div class="cubas">
+  <article class="cuba" data-entra="sobe"><div class="pic"><img src="img/milho.jpg" alt="Gelato de milho com canela" loading="lazy" width="1200" height="1000"></div>
+   <div class="etq"><span class="n">CUBA 01</span><h3>Milho com canela</h3><p>Cremoso, com cara de festa junina e um pauzinho de canela por cima.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514996878724?text=Oi%2C%20Vellutine!%20Vim%20pelo%20site%20e%20quero%20o%20gelato%20de%20milho%20com%20canela.%20Qual%20o%20valor%3F">Pedir este</a></div></article>
+  <article class="cuba"><div class="pic"><img src="img/casquinha.jpg" alt="Casquinha com gelato roxo de frutas" loading="lazy" width="1200" height="1000"></div>
+   <div class="etq"><span class="n">CUBA 02</span><h3>Casquinha de frutas</h3><p>Gelato de frutas bem roxo, na casquinha. Ou escolha o copo.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514996878724?text=Oi%2C%20Vellutine!%20Vim%20pelo%20site%20e%20quero%20um%20gelato%20de%20frutas%20na%20casquinha.%20Qual%20o%20valor%3F">Pedir este</a></div></article>
+  <article class="cuba"><div class="pic"><img src="img/cuba-rosa-real.jpg" alt="Cubas de gelato de morango e de chocolate" loading="lazy" width="1200" height="800"></div>
+   <div class="etq"><span class="n">CUBA 03</span><h3>Morango e chocolate</h3><p>Duas cubas lado a lado, uma com morangos fatiados por cima, outra com chocolate bem escuro.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514996878724?text=Oi%2C%20Vellutine!%20Vim%20pelo%20site%20e%20quero%20gelato%20de%20morango%20e%20de%20chocolate.%20Qual%20o%20valor%3F">Pedir este</a></div></article>
+  <article class="cuba"><div class="pic"><img src="img/waffle.jpg" alt="Bubble waffle" loading="lazy" width="1200" height="1000"></div>
+   <div class="etq"><span class="n">CUBA 04</span><h3>Bubble waffle</h3><p>Fora do gelato, a casa também tem waffle de bolinhas douradas. Pergunte os recheios.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514996878724?text=Oi%2C%20Vellutine!%20Vim%20pelo%20site%20e%20quero%20o%20bubble%20waffle.%20Qual%20o%20valor%3F">Pedir este</a></div></article>
+  <article class="cuba"><div class="pic"><img src="img/morango-real.jpg" alt="Vitrine com cubas de gelato" loading="lazy" width="1200" height="800"></div>
+   <div class="etq"><span class="n">CUBA 05</span><h3>Caramelo salgado e Ovomaltine</h3><p>Dois sabores que os clientes elogiam, direto da vitrine de cubas. Veja o que está disponível hoje.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514996878724?text=Oi%2C%20Vellutine!%20Vim%20pelo%20site%20e%20quero%20gelato%20de%20caramelo%20salgado%20e%20de%20Ovomaltine.%20Qual%20o%20valor%3F">Pedir este</a></div></article>
+ </div>
+</section>
+
+<section class="casa">
+ <div class="w"><div class="grid">
+  <div><p class="kick" style="color:var(--inox)">A casa</p><h2>Gelato que se vê sendo tirado da cuba</h2>
+   <p data-palavras>Aqui o sabor está à mostra, em cubas de inox cheias de creme, calda, castanha e fruta de verdade. É só apontar o que quer e ver a bola ser feita na sua frente.</p>
+   <blockquote>"Amarelo o melhor sabor! Eles produzem as casquinhas aqui"<cite>Julio S., no Google</cite></blockquote></div>
+  <div class="pic" data-entra="foto"><div class="pic" style="border:0;box-shadow:none;border-radius:0"><img src="img/cubas.jpg" alt="Cubas de inox cheias de gelato" loading="lazy" width="1600" height="900"></div></div>
+ </div></div>
+</section>
+
+<section class="gal w">
+ <p class="kick">De pertinho</p>
+ <h2>Um olhar nas cubas</h2>
+ <div class="g">
+  <div class="l"><img src="img/cubas-real.jpg" alt="Colher servindo gelato de uma cuba" loading="lazy" width="1400" height="934"></div>
+  <div><img src="img/casq-real.jpg" alt="Casquinha de gelato de frutas" loading="lazy" width="1000" height="1000"></div>
+  <div><img src="img/milho-real.jpg" alt="Gelato de milho com canela" loading="lazy" width="929" height="560"></div>
+  <div><img src="img/vitrine-real.jpg" alt="Vitrine de gelatos" loading="lazy" width="1400" height="1867"></div>
+  <div><img src="img/waffle-real.jpg" alt="Bubble waffle" loading="lazy" width="1170" height="2080"></div>
+  <div class="l"><img src="img/cuba-rosa-real.jpg" alt="Cubas de morango e chocolate" loading="lazy" width="1400" height="934"></div>
+ </div>
+</section>
+
+<section class="dep">
+ <div class="w">
+  <p class="kick" style="color:var(--inox)">Quem já foi</p>
+  <h2>4,8 no Google</h2>
+  <p class="sub">136 avaliações. Algumas delas:</p>
+  <div class="cards">
+   <figure><div class="st">★★★★★</div><blockquote>Estou impressionada com a qualidade dos gelatos! Além dos sabores deliciosos, com ingredientes de qualidade, a textura é extremamente cremosa e equilibrada. Dá para perceber o cuidado e o carinho em cada detalhe. O atendimento é acolhedor. Recomendo a todos que procuram um gelato artesanal realmente diferenciado.</blockquote><figcaption>Mayra S., no Google</figcaption></figure>
+   <figure><div class="st">★★★★★</div><blockquote>Sabores Caramelo Salgado e Ovomaltine são deliciosos! Espaço delicadamente decorado e muitas opções de gelato, na Casquinha ou no Copo! Também tem opções de brownie, petit gateau e cookies no cardápio, além de Picolé de Frutas (pedaços de frutas mesmo) e o PetColé para seu Dog ficar feliz! Conheça o cardápio divulgado no instagram e experimente!</blockquote><figcaption>Amanda C., no Google</figcaption></figure>
+   <figure><div class="st">★★★★★</div><blockquote>Sorvete maravilhoso e atendimento personalizado, provavelmente são os donos, pois é muito bom. Realmente vale a pena conferir!</blockquote><figcaption>Luis C., no Google</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="ped" id="pedido">
+ <div class="w">
+  <p class="kick" style="color:var(--ameixa)">Monte o pedido</p>
+  <h2>O que vai hoje?</h2>
+  <p>Marque o que deu vontade. A gente monta a mensagem e você só envia.</p>
+  <form data-pedido="5514996878724" data-oi="Oi, Vellutine! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais sabores tem hoje e qual o valor?">
+   <fieldset><legend>Escolha uma ou mais</legend>
+    <label><input type="checkbox" value="gelato de milho com canela" checked>Gelato de milho com canela</label>
+    <label><input type="checkbox" value="gelato de frutas na casquinha">Gelato de frutas na casquinha</label>
+    <label><input type="checkbox" value="gelato de morango">Gelato de morango</label>
+    <label><input type="checkbox" value="gelato de chocolate">Gelato de chocolate</label>
+    <label><input type="checkbox" value="bubble waffle">Bubble waffle</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Copo ou casquinha, para quantas pessoas">
+   <p data-msg aria-live="polite">Oi, Vellutine! Vim pelo site e quero fazer um pedido.</p>
+   <a class="btn" data-btn data-envia href="https://wa.me/5514996878724" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="duv w">
+ <p class="kick">Dúvidas</p>
+ <h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp. A mensagem já vai escrita, é só mandar.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp, junto com os sabores do dia.</p></details>
+ <details><summary>Quais sabores tem hoje?</summary><p>A vitrine muda. Pergunte no WhatsApp o que está disponível hoje.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Posso ir aí?</summary><p>Pode. Estamos na R. Bahia, 639, Centro, Marília. O horário está logo abaixo.</p></details>
+</section>
+
+<section class="hor">
+ <div class="w"><div class="grid">
+  <div><h2>Horário</h2>
+   <table>
+    <tr class="fe"><td>Segunda</td><td>Fechado</td></tr>
+    <tr><td>Terça</td><td>15h às 22h</td></tr><tr><td>Quarta</td><td>15h às 22h</td></tr><tr><td>Quinta</td><td>15h às 22h</td></tr><tr><td>Sexta</td><td>15h às 22h</td></tr><tr><td>Sábado</td><td>15h às 22h</td></tr><tr><td>Domingo</td><td>15h às 22h</td></tr>
+   </table></div>
+  <div><h2>Onde</h2>
+   <address>R. Bahia, 639<br>Centro, Marília - SP<br>CEP 17509-150</address>
+   <p style="margin-bottom:22px">WhatsApp: (14) 99687-8724</p>
+   <a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5514996878724?text=Oi%2C%20Vellutine!%20Vim%20pelo%20site.">Chamar no WhatsApp</a></div>
+ </div></div>
+</section>
+<footer>Vellutine Gelato Artesanal · Marília-SP</footer>
+
+<div class="fixo" id="fixo"><a class="btn" data-btn href="#pedido">Monte o seu pedido</a></div>
+<script>
+const fx=document.getElementById('fixo');
+addEventListener('scroll',()=>fx.classList.toggle('on',scrollY>innerHeight*0.9),{passive:true});
+</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body>
+</html>
